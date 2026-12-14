@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RozKamao.store - Students Ke Liye Micro Tasks Aur Earning Guide</title>
+<meta name="description" content="RozKamao.store - Pakistan ke students ke liye free micro tasks, social media promotion, aur online earning guide. Ghar bethe skills seekho aur rewards pao.">
+<meta name="keywords" content="online earning pakistan, student earning, micro tasks, roz kamao">
+<!-- GOOGLE ADSENSE - Yahan Apna Code Paste Karna Jab Google De -->
+<!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXX"></script> -->
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+body{background:#f8fafc;color:#1e293b;padding-bottom:80px}
+.topbar{background:#0f172a;color:#fff;padding:10px 15px;display:flex;justify-content:space-between;align-items:center;font-size:13px}
+.topbar a{color:#ffcc00;text-decoration:none;font-weight:700}
+.header{background:linear-gradient(135deg,#6a11cb,#2575fc);color:#fff;padding:28px 15px;text-align:center;border-radius:0 0 25px 25px}
+.header h1{font-size:30px}
+.header p{opacity:.9;margin-top:8px;font-size:14px;line-height:1.5}
+.header button{background:#ffcc00;border:none;padding:12px 22px;border-radius:25px;font-weight:800;margin-top:15px;cursor:pointer;font-size:15px}
+.wallet{background:#fff;margin:15px;padding:18px;border-radius:18px;box-shadow:0 4px 15px rgba(0,0,0,.08);display:flex;justify-content:space-between;align-items:center}
+.wallet b{font-size:26px;color:#6a11cb}
+.wallet span{font-size:12px;color:#64748b}
+.wallet button{background:#2575fc;color:#fff;border:none;padding:10px 14px;border-radius:20px;font-weight:700;cursor:pointer}
+.ad-box{background:#e2e8f0;margin:15px;padding:18px;border-radius:12px;text-align:center;font-size:12px;color:#64748b;border:1px dashed #94a3b8}
+.section{margin:18px 15px 0}
+.section h2{font-size:19px;margin-bottom:8px}
+.section p{font-size:14px;line-height:1.6;color:#475569}
+.task{background:#fff;padding:14px;border-radius:14px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 8px rgba(0,0,0,.05)}
+.task h4{font-size:14px}
+.task p{font-size:12px;color:#64748b;margin-top:3px}
+.task button{background:#2575fc;color:#fff;border:none;padding:8px 14px;border-radius:20px;font-weight:700;cursor:pointer}
+.task button.done{background:#22c55e}
+.blog{background:#fff;padding:16px;border-radius:14px;margin-bottom:10px}
+.blog h3{font-size:15px;margin-bottom:6px}
+.blog p{font-size:13px;color:#475569;line-height:1.6}
+.blog a{color:#2575fc;font-weight:700;font-size:13px;text-decoration:none}
+.ref-box{background:linear-gradient(135deg,#ff9a00,#ff5e00);color:#fff;padding:18px;border-radius:15px;text-align:center}
+.ref-box input{width:100%;padding:10px;border:none;border-radius:10px;margin:10px 0;text-align:center;font-weight:700}
+.ref-box button{background:#fff;border:none;padding:10px 18px;border-radius:20px;font-weight:800;cursor:pointer}
+.page{display:none}
+.page.active{display:block}
+.page-content{background:#fff;margin:15px;padding:20px;border-radius:15px;line-height:1.7;font-size:14px}
+.page-content h2{margin-bottom:10px}
+.page-content h3{margin:15px 0 6px}
+.page-content p{margin-bottom:10px;color:#475569}
+.page-content ul{margin-left:18px;color:#475569}
+.withdraw input,.withdraw select{width:100%;padding:12px;margin:8px 0;border:1px solid #ddd;border-radius:10px}
+.withdraw button{width:100%;background:#6a11cb;color:#fff;border:none;padding:13px;border-radius:12px;font-weight:800;cursor:pointer}
+.bottom-nav{position:fixed;bottom:0;left:0;right:0;background:#fff;display:flex;justify-content:space-around;padding:12px 0;box-shadow:0 -2px 10px rgba(0,0,0,.1);z-index:99}
+.bottom-nav div{text-align:center;font-size:12px;cursor:pointer;color:#64748b}
+.bottom-nav div.active{color:#6a11cb;font-weight:800}
+.footer{margin:20px 15px;text-align:center;font-size:12px;color:#94a3b8}
+.footer a{color:#2575fc;text-decoration:none;margin:0 5px}
+</style>
+</head>
+<body>
+
+<div class="topbar"><span>🇵🇰 RozKamao.store - Pakistan</span><a href="#" onclick="showPage('about',null)">About Us</a></div>
+
+<!-- HOME -->
+<div id="home" class="page active">
+  <div class="header">
+    <h1>💰 RozKamao.store</h1>
+    <p>Students Ke Liye Free Micro Tasks, Skills Aur Rewards.<br>Joining FREE Hai. Koi Investment Nahi.</p>
+    <button onclick="showPage('tasks',null)">Aaj Ke Tasks Dekho →</button>
+  </div>
+
+  <div class="wallet">
+    <div><span>TUMHARA BALANCE</span><br><b><span id="coins">0</span> Coins</b><br><span>= Rs. <span id="rupees">0</span></span></div>
+    <button onclick="dailyCheckin()">Daily Check-in<br>+100 Coins</button>
+  </div>
+
+  <!-- GOOGLE AD KI JAGAH - 1 -->
+  <div class="ad-box">
+    <!-- AdSense Ad Yahan Aayegi Jab Approve Hoga -->
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXX" data-ad-slot="XXXX" data-ad-format="auto"></ins>
+    <span>Advertisement</span>
+  </div>
+
+  <div class="section"><h2>🔥 Aaj Ke Tasks - Social Promotion</h2><p>Neeche diye gaye tasks businesses ki social media promotion ke liye hain. Task complete karne par Coins milenge.</p><br><div id="taskList"></div></div>
+
+  <div class="section"><div class="ref-box"><h3>Dost Ko Invite Karo, 500 Coins Pao!</h3><input id="refLink" value="https://rozkamao.store?ref=BILAL123" readonly><button onclick="copyRef()">Link Copy Karo</button><p style="font-size:12px;margin-top:8px">Har Dost Ke Join Par 500 Coins Milenge</p></div></div>
+
+  <div class="section"><h2>📚 Earning Guide - Blog</h2>
+    <div class="blog"><h3>1. Student Ghar Bethe Kaise Kama Sakta Hai? (2026 Guide)</h3><p>Pakistan me student ke paas 3 tareeqe hain: 1) Social media management, 2) Video editing, 3) Online shop ki promotion. RozKamao par tum in teeno ki practice kar sakte ho aur rewards pa sakte ho. Sab se pehle apni skill choose karo...</p><a href="#" onclick="showPage('blog1',null)">Poora Parho →</a></div>
+    <div class="blog"><h3>2. WhatsApp Se Earning Ka Sahi Tareeqa Kya Hai?</h3><p>WhatsApp Status par product share karna ek real marketing ka kaam hai. Dukaandaar is kaam ke liye paisa dete hain kyunki unko customer chahiye hota hai. Is kaam me jhoot nahi hai, mehnat hai...</p><a href="#" onclick="showPage('blog1',null)">Poora Parho →</a></div>
+    <div class="blog"><h3>3. Referral System Kaise Kaam Karta Hai?</h3><p>Jab tum kisi dost ko invite karte ho, to company ko naya user milta hai. Isliye company tumhe reward deti hai. Ye Daraz aur JazzCash jaisa hi system hai...</p><a href="#" onclick="showPage('blog1',null)">Poora Parho →</a></div>
+  </div>
+</div>
+
+<!-- TASKS -->
+<div id="tasks" class="page">
+  <div class="header"><h1>📋 Tasks</h1><p>Task Complete Karo, Coins Pao</p></div>
+  <div class="section"><div id="allTasks"></div></div>
+  <div class="section"><div class="blog"><h3>🎡 Lucky Spin</h3><p>Roz 1 Spin FREE hai.</p><button onclick="spin()" style="background:#ffcc00;border:none;padding:10px 16px;border-radius:20px;font-weight:800;cursor:pointer;margin-top:8px">SPIN KARO</button><p id="spinResult" style="color:#22c55e;font-weight:700;margin-top:8px"></p></div></div>
+</div>
+
+<!-- WALLET -->
+<div id="wallet" class="page">
+  <div class="header"><h1>💰 Wallet</h1><p>Withdraw Sirf Friday Ko Hoga</p></div>
+  <div class="section"><div class="withdraw" style="background:#fff;padding:18px;border-radius:15px">
+    <h3>Withdraw Request</h3>
+    <p style="font-size:13px;color:#64748b;margin:8px 0">Minimum: 10,000 Coins = Rs. 1,000<br>Fee: 20% - Tumhe Milenge Rs. 800<br>Method: JazzCash / Easypaisa</p>
+    <select id="method"><option>JazzCash</option><option>Easypaisa</option></select>
+    <input id="number" placeholder="JazzCash Number - 0330-xxxxxxx">
+    <input id="name" placeholder="Apna Poora Naam">
+    <button onclick="withdraw()">Withdraw Request Karo</button>
+    <p id="withdrawMsg" style="color:#22c55e;font-weight:700;margin-top:8px"></p>
+  </div></div>
+</div>
+
+<!-- ABOUT -->
+<div id="about" class="page"><div class="page-content"><h2>About Us - RozKamao.store</h2><p>RozKamao.store ek Pakistani platform hai jo students aur young logon ko micro tasks ke zariye online earning aur digital skills seekhne ka moka deta hai.</p><h3>Hum Kya Karte Hain?</h3><p>Hum choti businesses jaise SkyBazaar.store aur local dukaanon ki social media promotion karte hain. Jab hamare users unki promotion karte hain, to businesses humein payment karte hain, aur hum uska hissa apne users ko Coins ki shakal me dete hain.</p><h3>Humara Mission</h3><ul><li>Students ko FREE me earning ka moka dena</li><li>Koi investment nahi, koi fraud nahi</li><li>Digital marketing ki skill sikhana</li></ul><p>Contact: <b>support@rozkamao.store</b> | WhatsApp: 0330-6247133</p></div></div>
+
+<!-- PRIVACY -->
+<div id="privacy" class="page"><div class="page-content"><h2>Privacy Policy</h2><p>Last Updated: December 2026</p><h3>Hum Kya Data Lete Hain?</h3><p>Hum sirf tumhara naam, WhatsApp number aur Coins ka hisab rakhte hain. Tumhara password ya bank detail hum kabhi nahi maangte.</p><h3>Data Kaise Use Hota Hai?</h3><ul><li>Withdraw ke liye JazzCash number use hota hai</li><li>Task verify karne ke liye</li><li>Website ko behtar banane ke liye</li></ul><h3>Cookies</h3><p>Google AdSense aur Google Analytics cookies use kar sakte hain. Tum browser se cookies band kar sakte ho.</p><h3>Third Party Ads</h3><p>Hamari website par Google AdSense ke ads aa sakte hain. Google tumhari pasand ke hisab se ads dikha sakta hai.</p></div></div>
+
+<!-- CONTACT -->
+<div id="contact" class="page"><div class="page-content"><h2>Contact Us</h2><p>Koi bhi sawal ho to hum se rabta karo:</p><p><b>Email:</b> support@rozkamao.store<br><b>WhatsApp:</b> 0330-6247133<br><b>Address:</b> Lahore, Punjab, Pakistan<br><b>Timing:</b> Subah 10 se Raat 10 tak</p><h3>Withdraw Me Masla Hai?</h3><p>Friday ko Withdraw na aaye to WhatsApp par apna Naam aur Number bhejo, hum 24 ghante me jawab denge.</p></div></div>
+
+<!-- TERMS -->
+<div id="terms" class="page"><div class="page-content"><h2>Terms & Conditions</h2><p>1. Joining FREE hai, koi paisa nahi dena.</p><p>2. Ek banda sirf ek account bana sakta hai. Fake accounts ban kar diye jayenge.</p><p>3. Task me jhoot bolna ya fake screenshot bhejna mana hai.</p><p>4. 10,000 Coins = Rs. 1,000. 20% fee kat kar Rs. 800 milenge.</p><p>5. Withdraw sirf Friday ko hoga.</p><p>6. Hum kisi bhi waqt rules badal sakte hain, lekin pehle bata kar.</p><p>7. Ye website earning ka guarantee nahi deti, ye rewards program hai jo businesses ke budget par depend karta hai.</p></div></div>
+
+<!-- BLOG DETAIL -->
+<div id="blog1" class="page"><div class="page-content"><h2>Student Ghar Bethe Kaise Kama Sakta Hai?</h2><p>Pakistan me 2026 me student ke paas sab se acha moka digital marketing hai. Har dukaan ko customer chahiye, aur wo customer WhatsApp, TikTok aur Instagram se aata hai.</p><p>Agar tum din me 2 ghante bhi is kaam ko do, to tum mahine me Rs. 5,000 se Rs. 10,000 tak kama sakte ho. Lekin is ke liye mehnat chahiye, koi jadu nahi hai.</p><p>RozKamao par tum pehle chote tasks se shuru karo, phir jab tumhe samajh aa jaye to apni khud ki service bechna shuru karo jaise Video Editing ya Page Management.</p></div></div>
+
+<div class="footer">
+  <a href="#" onclick="showPage('about',null)">About Us</a> | <a href="#" onclick="showPage('privacy',null)">Privacy Policy</a> | <a href="#" onclick="showPage('contact',null)">Contact Us</a> | <a href="#" onclick="showPage('terms',null)">Terms</a>
+  <p style="margin-top:8px">© 2026 RozKamao.store - All Rights Reserved | Made in Lahore, Pakistan</p>
+</div>
+
+<div class="bottom-nav">
+  <div class="active" onclick="showPage('home',this)">🏠<br>Home</div>
+  <div onclick="showPage('tasks',this)">📋<br>Tasks</div>
+  <div onclick="showPage('wallet',this)">💰<br>Wallet</div>
+  <div onclick="showPage('about',this)">ℹ️<br>About</div>
+</div>
+
+<script>
+let coins = parseInt(localStorage.getItem('rozkamao_coins')||'0');
+let tasksDone = parseInt(localStorage.getItem('rozkamao_tasks')||'0');
+let adminTasks = JSON.parse(localStorage.getItem('admin_tasks')||'null');
+let tasks = adminTasks || [
+  {id:1, title:"SkyBazaar.store ko WhatsApp Status par Share karo", reward:300, desc:"SkyBazaar ki promotion karo", link:"https://skybazaar.store"},
+  {id:2, title:"RozKamao ki YouTube Video dekho aur Comment karo", reward:200, desc:"Video dekho, seekho", link:"https://youtube.com"},
+  {id:3, title:"Instagram Page ko Follow karo", reward:200, desc:"Naye tasks ke liye follow karo", link:"https://instagram.com"},
+  {id:4, title:"Website ko 5 Dost ko WhatsApp par Share karo", reward:500, desc:"Dost ko invite karo", link:"https://wa.me/923110482356"},
+];
+function updateUI(){
+  document.getElementById('coins').innerText = coins;
+  document.getElementById('rupees').innerText = Math.floor(coins/10);
+  localStorage.setItem('rozkamao_coins', coins);
+  localStorage.setItem('rozkamao_tasks', tasksDone);
+  renderTasks();
+}
+function renderTasks(){
+  let html = tasks.map(t=>{
+    let done = localStorage.getItem('task_'+t.id)==='1';
+    return `<div class="task"><div><h4>${t.title}</h4><p>${t.desc} - <b>+${t.reward} Coins</b></p></div><button class="${done?'done':''}" onclick="doTask(${t.id},${t.reward})">${done?'Ho Gaya ✓':'Karo'}</button></div>`
+  }).join('');
+  document.getElementById('taskList').innerHTML = html;
+  document.getElementById('allTasks').innerHTML = html;
+}
+function doTask(id, reward){
+  let task = tasks.find(t=>t.id===id);
+  if(task && task.link){ window.open(task.link, '_blank'); }
+  if(localStorage.getItem('task_'+id)==='1'){ return; }
+  setTimeout(()=>{
+    localStorage.setItem('task_'+id,'1');
+    coins += reward; tasksDone++;
+    alert(`Mubarak! +${reward} Coins mil gaye!`);
+    updateUI();
+  }, 2000);
+}
+function dailyCheckin(){
+  let today = new Date().toDateString();
+  if(localStorage.getItem('checkin')===today){ alert('Aaj ka Check-in ho gaya hai!'); return; }
+  localStorage.setItem('checkin', today);
+  coins += 100; updateUI(); alert('Daily Check-in: +100 Coins!');
+}
+function copyRef(){
+  let inp = document.getElementById('refLink');
+  inp.select(); document.execCommand('copy');
+  alert('Link Copy Ho Gaya!');
+}
+function spin(){
+  if(localStorage.getItem('spin')===new Date().toDateString()){ alert('Aaj ka Spin ho gaya!'); return; }
+  localStorage.setItem('spin', new Date().toDateString());
+  let win = [50,100,500,50,200][Math.floor(Math.random()*5)];
+  coins += win;
+  document.getElementById('spinResult').innerText = `🎉 Tumne ${win} Coins jeet liye!`;
+  updateUI();
+}
+function withdraw(){
+  let num = document.getElementById('number').value;
+  let name = document.getElementById('name').value;
+  if(coins < 10000){ alert('Minimum 10,000 Coins chahiye! Abhi '+coins+' hain.'); return; }
+  if(!num || !name){ alert('Number aur Naam likho!'); return; }
+  document.getElementById('withdrawMsg').innerText = `✅ Request Mil Gayi ${name}! Friday ko Rs. 800 tumhare ${num} par aayenge.`;
+  coins -= 10000; updateUI();
+}
+function showPage(id, el){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  if(el){ document.querySelectorAll('.bottom-nav div').forEach(d=>d.classList.remove('active')); el.classList.add('active'); }
+  window.scrollTo(0,0);
+}
+updateUI();
+</script>
+</body>
+</html>
